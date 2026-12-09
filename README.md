@@ -1,6 +1,6 @@
 ### Bonjour, je suis Baptiste 👋
 
-Étudiant en **M2 Digital Strategy & Innovation** à l'EM Normandie (Paris). Je conçois des applications utiles et je les mets en ligne en pilotant des agents IA, de la spécification aux tests.
+Étudiant en **M2 Digital Strategy & Innovation** à l'EM Normandie (Paris). Je conçois des applications qui me sont utiles au quotidien et je les mets en ligne en pilotant des agents IA, de la spécification aux tests.
 
 🎯 Je cherche un **stage de fin d'études en développement / IA**.
 
